@@ -1,0 +1,47 @@
+.main-container {
+  display: grid;
+  grid-template-columns: repeat(11, 1fr);
+  gap: 24px;
+}
+.bottles-container {
+  grid-column: 1 / span 9;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.carts-container {
+  grid-column: 10 / span 2;
+  border: 2px solid teal;
+  border-radius: 10px;
+  color: black;
+  overflow: hidden;
+}
+.container-title {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(158, 210, 210);
+  height: fit-content;
+  padding: 0 8px;
+}
+.carts {
+  padding: 10px;
+}
+@media only screen and (max-width: 640px) {
+  .main-container {
+    grid-template-columns: repeat(1, 1fr);
+    padding: 24px;
+  }
+  .bottles-container {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 16px;
+  }
+  .carts-container {
+    grid-column: 1 / span 9;
+  }
+  .carts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
